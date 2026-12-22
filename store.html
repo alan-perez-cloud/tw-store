@@ -39,96 +39,16 @@
     <!-- STORE BODY -->
     <div class="tw-store-body">
       <div class="tw-store-top">
-        <h1 class="tw-store-title" id="store-title">ONE ON TWOISM</h1>
+        <h1 class="tw-store-title" id="store-title"></h1>
         <div class="tw-store-tabs">
-          <select class="tw-filter" id="store-select">
-            <option value="colecciones">Colecciones</option>
-            <option value="new-arrivals">New Arrivals</option>
-            <option value="tshirts">T-Shirts</option>
-          </select>
+          <select class="tw-filter" id="store-select" aria-label="Categoría"></select>
         </div>
       </div>
       <div class="tw-store-grid" id="store-grid"></div>
     </div>
 
-    <script>
-      const secciones = {
-        "colecciones": {
-          titulo: "ONE ON TWOISM",
-          productos: [
-            { item: "Item 001", nombre: "NEW NEW AGE",              precio: "€180 EUR", imagen: "model-1.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "UNIVERSAL CONNECTIONS",    precio: "€320 EUR", imagen: "model-2.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "GENERAL INDEX X UNITED",   precio: "€450 EUR", imagen: "model-3.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "GENERAL INDEX X UNITED II",precio: "€450 EUR", imagen: "model-4.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "GENERAL INDEX Y-LOCK",     precio: "€290 EUR", imagen: "model-5.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "GENERAL INDEX X ARROWS",   precio: "€500 EUR", imagen: "model-1.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "ANTIGAUGUIN BLOUSON",      precio: "€950 EUR", imagen: "model-2.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "ARROWS & SONS JACKET",     precio: "€740 EUR", imagen: "model-3.png", status: "Sold out", link: "#" },
-          ]
-        },
-        "new-arrivals": {
-          titulo: "NEW ARRIVALS",
-          productos: [
-           { item: "Item 030", nombre: "AUDIOGUIDE 3",      precio: "€60 EUR",  imagen: "product-7.jpg",  status: "Sold out", link: "#" },
-      { item: "Item 029", nombre: "AUDIOGUIDE (2019)", precio: "€50 EUR",  imagen: "product-8.jpg",  status: "Sold out", link: "#" },
-      { item: "Item 028", nombre: "PLAYING CARDS",     precio: "€35 EUR",  imagen: "product-9.jpg",  status: "Sold out", link: "#" },
-      { item: "Item 027", nombre: "201-460 T-SHIRT",   precio: "€180 EUR", imagen: "product-10.jpg", status: "Sold out", link: "#" },
-      { item: "Item 026", nombre: "TWOISM TEE",        precio: "€150 EUR", imagen: "product-11.jpg", status: "Sold out", link: "#" },
-      { item: "Item 025", nombre: "LOCK CARGO PANT",   precio: "€410 EUR", imagen: "product-12.jpg", status: "Sold out", link: "#" },
-     { item: "Item 027", nombre: "201-460 T-SHIRT",   precio: "€180 EUR", imagen: "product-10.jpg", status: "Sold out", link: "#" },
-      { item: "Item 026", nombre: "TWOISM TEE",        precio: "€150 EUR", imagen: "product-11.jpg", status: "Sold out", link: "#" },
-      { item: "Item 027", nombre: "201-460 T-SHIRT",   precio: "€180 EUR", imagen: "product-10.jpg", status: "Sold out", link: "#" },
-      { item: "Item 026", nombre: "TWOISM TEE",        precio: "€150 EUR", imagen: "product-11.jpg", status: "Sold out", link: "#" },
-      
-    ]
-        },
-        "tshirts": {
-          titulo: "T-SHIRTS",
-          productos: [
-            { item: "Item 001", nombre: "AUDIOGUIDE 3",    precio: "€60 EUR",  imagen: "model-1.png", status: "Sold out", link: "#" },
-            { item: "Item 025", nombre: "LOCK CARGO PANT",   precio: "€410 EUR", imagen: "product-9.jpg",  status: "Sold out", link: "#" },
-      { item: "Item 026", nombre: "TWOISM TEE",        precio: "€150 EUR", imagen: "product-10.jpg", status: "Sold out", link: "#" },
-      { item: "Item 027", nombre: "201-460 T-SHIRT",   precio: "€180 EUR", imagen: "product-11.jpg", status: "Sold out", link: "#" },
-      { item: "Item 028", nombre: "AUDIOGUIDE 3",      precio: "€60 EUR",  imagen: "product-12.jpg", status: "Sold out", link: "#" },
-      { item: "Item 029", nombre: "PLAYING CARDS",     precio: "€35 EUR",  imagen: "product-1.jpg",  status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "201-460 T-SHIRT", precio: "€180 EUR", imagen: "model-4.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "TWOISM TEE",      precio: "€150 EUR", imagen: "model-5.png", status: "Sold out", link: "#" },
-            { item: "Item 001", nombre: "LOCK CARGO PANT", precio: "€410 EUR", imagen: "model-3.png", status: "Sold out", link: "#" },
-   
-      { item: "Item 030", nombre: "AUDIOGUIDE (2019)", precio: "€50 EUR",  imagen: "product-2.jpg",  status: "Sold out", link: "#" },
-   
-          ]
-        }
-      };
-
-      function renderSeccion(key) {
-        const seccion = secciones[key] || secciones["colecciones"];
-        document.getElementById("store-title").textContent = seccion.titulo;
-        document.getElementById("store-grid").innerHTML = seccion.productos.map(p => `
-          <a class="tw-store-item" href="${p.link}">
-            <img src="${p.imagen}" alt="${p.nombre}" />
-            <span class="tw-store-item-line">
-              <span class="tw-store-item-number">${p.item}</span>
-              <span class="tw-store-item-name">${p.nombre}</span>
-              <span class="tw-store-item-status">${p.status || ""}</span>
-            </span>
-          </a>
-        `).join("");
-      }
-
-      // Leer URL param y setear select
-      const params = new URLSearchParams(window.location.search);
-      const seccionInicial = params.get("seccion") || "colecciones";
-      document.getElementById("store-select").value = seccionInicial;
-      renderSeccion(seccionInicial);
-
-      // Select filter
-      document.getElementById("store-select").addEventListener("change", function () {
-        const key = this.value;
-        history.pushState({}, "", `?seccion=${key}`);
-        renderSeccion(key);
-      });
-    </script>
+    <script src="woo.js"></script>
+    <script src="store.js"></script>
 
     <script src="search.js"></script>
 

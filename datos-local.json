@@ -1,0 +1,780 @@
+{
+ "categories": [
+  {
+   "id": 40,
+   "name": "Colecciones",
+   "slug": "colecciones",
+   "count": 8
+  },
+  {
+   "id": 41,
+   "name": "New Arrivals",
+   "slug": "new-arrivals",
+   "count": 10
+  },
+  {
+   "id": 42,
+   "name": "T-Shirts",
+   "slug": "tshirts",
+   "count": 10
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "name": "NEW NEW AGE",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "18000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-1.png",
+     "thumbnail": "model-1.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "UNIVERSAL CONNECTIONS",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "32000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-2.png",
+     "thumbnail": "model-2.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "GENERAL INDEX X UNITED",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "45000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-3.png",
+     "thumbnail": "model-3.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "GENERAL INDEX X UNITED II",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "45000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-4.png",
+     "thumbnail": "model-4.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "GENERAL INDEX Y-LOCK",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "29000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-5.png",
+     "thumbnail": "model-5.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "GENERAL INDEX X ARROWS",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "50000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-1.png",
+     "thumbnail": "model-1.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "ANTIGAUGUIN BLOUSON",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "95000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-2.png",
+     "thumbnail": "model-2.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "ARROWS & SONS JACKET",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "74000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-3.png",
+     "thumbnail": "model-3.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 40,
+     "slug": "colecciones",
+     "name": "Colecciones"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "AUDIOGUIDE 3",
+   "sku": "Item 030",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "6000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-7.jpg",
+     "thumbnail": "product-7.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "AUDIOGUIDE (2019)",
+   "sku": "Item 029",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "5000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-8.jpg",
+     "thumbnail": "product-8.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "PLAYING CARDS",
+   "sku": "Item 028",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "3500",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-9.jpg",
+     "thumbnail": "product-9.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "201-460 T-SHIRT",
+   "sku": "Item 027",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "18000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-10.jpg",
+     "thumbnail": "product-10.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "TWOISM TEE",
+   "sku": "Item 026",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "15000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-11.jpg",
+     "thumbnail": "product-11.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "LOCK CARGO PANT",
+   "sku": "Item 025",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "41000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-12.jpg",
+     "thumbnail": "product-12.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "201-460 T-SHIRT",
+   "sku": "Item 027",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "18000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-10.jpg",
+     "thumbnail": "product-10.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "TWOISM TEE",
+   "sku": "Item 026",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "15000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-11.jpg",
+     "thumbnail": "product-11.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "201-460 T-SHIRT",
+   "sku": "Item 027",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "18000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-10.jpg",
+     "thumbnail": "product-10.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "name": "TWOISM TEE",
+   "sku": "Item 026",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "15000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-11.jpg",
+     "thumbnail": "product-11.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 41,
+     "slug": "new-arrivals",
+     "name": "New Arrivals"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "AUDIOGUIDE 3",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "6000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-1.png",
+     "thumbnail": "model-1.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "name": "LOCK CARGO PANT",
+   "sku": "Item 025",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "41000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-9.jpg",
+     "thumbnail": "product-9.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "TWOISM TEE",
+   "sku": "Item 026",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "15000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-10.jpg",
+     "thumbnail": "product-10.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "201-460 T-SHIRT",
+   "sku": "Item 027",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "18000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-11.jpg",
+     "thumbnail": "product-11.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "AUDIOGUIDE 3",
+   "sku": "Item 028",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "6000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-12.jpg",
+     "thumbnail": "product-12.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "PLAYING CARDS",
+   "sku": "Item 029",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "3500",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-1.jpg",
+     "thumbnail": "product-1.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "201-460 T-SHIRT",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "18000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-4.png",
+     "thumbnail": "model-4.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "TWOISM TEE",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "15000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-5.png",
+     "thumbnail": "model-5.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "LOCK CARGO PANT",
+   "sku": "Item 001",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "41000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "model-3.png",
+     "thumbnail": "model-3.png",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "AUDIOGUIDE (2019)",
+   "sku": "Item 030",
+   "permalink": "#",
+   "is_in_stock": false,
+   "prices": {
+    "price": "5000",
+    "currency_minor_unit": 2,
+    "currency_prefix": "€",
+    "currency_suffix": " EUR"
+   },
+   "images": [
+    {
+     "src": "product-2.jpg",
+     "thumbnail": "product-2.jpg",
+     "srcset": ""
+    }
+   ],
+   "categories": [
+    {
+     "id": 42,
+     "slug": "tshirts",
+     "name": "T-Shirts"
+    }
+   ]
+  }
+ ]
+}

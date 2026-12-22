@@ -60,7 +60,7 @@
       /* GRID */
       .tw-store-grid {
         display: grid;
-        grid-template-columns: repeat(6, 1fr);
+        grid-template-columns: repeat(4, 1fr);
         gap: 0;
         padding: 2rem;
       }
@@ -160,3 +160,45 @@
 /* .tw-store-header .tw-logo svg {
   filter: invert(1) sepia(1) saturate(10) hue-rotate(0deg) brightness(1.2);
 } */
+/* Producto sin imagen en WooCommerce */
+.tw-store-item-noimg {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: #f2f2f2;
+}
+
+.tw-store-msg {
+  grid-column: 1 / -1;
+  font-family: Verdana, sans-serif;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+/* Resultado del buscador como enlace al producto */
+a.tw-search-item {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Tablet y celular: mismo diseño, menos columnas */
+@media (max-width: 1024px) {
+  .tw-store-grid {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 1.5rem 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .tw-store-top {
+    padding: 1.25rem 1rem 0.75rem;
+    gap: 1rem;
+  }
+  .tw-store-title {
+    font-size: 1.4rem;
+  }
+  .tw-store-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 1rem 0.5rem;
+  }
+}

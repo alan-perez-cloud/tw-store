@@ -29,9 +29,17 @@
   let currentPage = 1;
   let currentFiltered = [];
 
-  fetch("productos-store.json")
-    .then((res) => res.json())
-    .then((data) => { productos = data; });
+  // Con woo.js cargado busca en WooCommerce; si no, usa el JSON local
+  const woo = window.TWWoo || null;
+  const esc = woo ? woo.esc : (s) => String(s ?? "");
+  let timer = null;
+  let ultima = "";
+
+  if (!woo) {
+    fetch("productos-store.json")
+      .then((res) => res.json())
+      .then((data) => { productos = data; });
+  }
 
   function renderResults(filtered, page) {
     const start = (page - 1) * ITEMS_PER_PAGE;
@@ -43,14 +51,16 @@
     if (paginated.length === 0) {
       html += '<p style="color:#888; font-size:0.85rem;">No results found.</p>';
     } else {
+      // Con WooCommerce el resultado es un enlace al producto; sin él, el <div> original
+      const tag = woo ? "a" : "div";
       html += paginated.map((p) => `
-        <div class="tw-search-item">
-          <img src="${p.imagen}" alt="${p.nombre}" />
+        <${tag} class="tw-search-item"${woo ? ` href="${esc(p.link || "#")}"` : ""}>
+          <img src="${esc(p.miniatura || p.imagen)}" alt="${esc(p.nombre)}" />
           <div>
-            <p class="tw-search-item-name">${p.nombre}</p>
-            <p class="tw-search-item-price">${p.precio}</p>
+            <p class="tw-search-item-name">${esc(p.nombre)}</p>
+            <p class="tw-search-item-price">${esc(p.precio)}</p>
           </div>
-        </div>
+        </${tag}>
       `).join("");
     }
 
@@ -85,9 +95,26 @@
       return;
     }
 
-    currentFiltered = productos.filter((p) =>
-      p.nombre.toLowerCase().includes(query)
-    );
-    renderResults(currentFiltered, currentPage);
+    if (!woo) {
+      currentFiltered = productos.filter((p) =>
+        p.nombre.toLowerCase().includes(query)
+      );
+      renderResults(currentFiltered, currentPage);
+      return;
+    }
+
+    clearTimeout(timer);
+    timer = setTimeout(async () => {
+      ultima = query;
+      try {
+        const res = await woo.productos({ search: query, per_page: "40" });
+        if (ultima !== query) return;
+        currentFiltered = res;
+        renderResults(currentFiltered, currentPage);
+      } catch (err) {
+        console.error(err);
+        searchResults.innerHTML = '<p class="tw-search-label">Products</p><p style="color:#888; font-size:0.85rem;">Search unavailable.</p>';
+      }
+    }, 250);
   });
 })();

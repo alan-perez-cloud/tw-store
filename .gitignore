@@ -13,3 +13,9 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Logs del frontend
+logs/
+
+# CSV del demo de productos
+productos-demo.csv
