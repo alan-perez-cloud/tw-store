@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="store.css" />
+    <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="store.css?v=2" />
     <link rel="icon" type="image/x-icon" href="tw2icon.ico" />
     <title>STORE — TWOISM</title>
   </head>
@@ -12,11 +12,13 @@
 
     <header class="tw-header tw-store-header">
       <div class="tw-menu">
-        <a href="index.html">Store</a>
+        <a href="store.html">Store</a>
         <a href="#">tw2ism</a>
         <a href="#">AudioGuide</a>
         <a href="#">Manifiesto</a>
       </div>
+      <button class="tw-burger" aria-label="Menú"><span></span><span></span><span></span></button>
+
       <div class="tw-logo">
         <img src="logotw_ye.svg" alt="" />
       </div>
@@ -26,9 +28,20 @@
         <a href="#"><img src="person.svg" alt="person" /></a>
       </div>
     </header>
+    <!-- MENÚ CELULAR -->
+    <div class="tw-nav-backdrop"></div>
+    <nav class="tw-nav-panel">
+      <button class="tw-nav-close" aria-label="Cerrar">✕</button>
+      <a href="store.html">Store</a>
+      <a href="#">tw2ism</a>
+      <a href="#">AudioGuide</a>
+      <a href="#">Manifiesto</a>
+    </nav>
+
 
     <!-- SEARCH PANEL -->
-    <div class="tw-search-panel">
+    <div class="tw-search-backdrop"></div>
+<div class="tw-search-panel">
       <div class="tw-search-panel-top">
         <input type="text" class="tw-search-input" placeholder="Search..." />
         <button class="tw-search-close">✕</button>
@@ -47,10 +60,11 @@
       <div class="tw-store-grid" id="store-grid"></div>
     </div>
 
-    <script src="woo.js"></script>
-    <script src="store.js"></script>
+    <script src="woo.js?v=2"></script>
+    <script src="store.js?v=2"></script>
 
-    <script src="search.js"></script>
+    <script src="search.js?v=2"></script>
 
+  <script src="nav.js?v=4"></script>
   </body>
 </html>
